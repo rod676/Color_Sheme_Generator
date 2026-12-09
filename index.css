@@ -1,0 +1,45 @@
+html, body {
+    margin: 0 ;
+    padding: 0;
+}
+
+body{
+    margin: 0 auto;
+    max-width: 550px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+}
+
+input{
+    padding: 0;
+    border: none;
+    width: 67px;
+    height: 37px;
+}
+
+select{
+    width: 312px;
+    
+}
+
+button{
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.displayCol{
+    display: flex;
+    width: 110px;
+    height: 312px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+}

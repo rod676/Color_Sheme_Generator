@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Color Sheme Generator</title>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <input type="color" id="seedColor">
+            <select name="mode" id="mode">
+                <option value="monochrome">monochrome</option>
+                <option value="monochrome-dark">monochrome-dark</option>
+                <option value="monochrome-light">monochrome-light</option>
+                <option value="analogic">analogic</option>
+                <option value="complement">complement</option>
+                <option value="analogic-complement">analogic-complement</option>
+                <option value="triad">triad</option>
+                <option value="quad">quad</option>
+            </select>
+            <button id="colorBtn" type="button">Get Color Scheme</button>
+        </nav>
+        <main id="displayCol" class="displayCol">
+        </main>
+    </div>
+    
+    <footer>creat by Rodolpho</footer>
+    <script src="index.js"></script>
+</body>
+</html>
